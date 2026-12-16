@@ -1,4 +1,4 @@
-# Clínica Turnos App — Guía de Prácticas #01: Estructuras de Datos
+# Clínica Turnos App — Estructuras de Datos
 
 Aplicación de consola desarrollada en Python bajo arquitectura modular y Programación Orientada a Objetos para la gestión semanal de turnos médicos de una clínica. 
 
@@ -45,22 +45,6 @@ clinica_turnos_app/
 ├── test_validaciones.py     # Pruebas básicas de índices y protección de datos
 ├── README.md                # Documentación técnica
 └── .gitignore               # Archivos temporales ignorados
-```
-
----
-
-## ▶️ Ejecución
-
-Desde la carpeta del proyecto `clinica_app`, ejecutar:
-
-```powershell
-python main.py
-```
-
-Para ejecutar las pruebas básicas:
-
-```powershell
-python test_validaciones.py
 ```
 
 ---
